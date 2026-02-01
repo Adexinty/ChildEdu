@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Top-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+  margin-bottom: 20px;
+}
+
+.links{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    font-size: 18px;
+}
+
+.links a{
+    color: black;
+    text-decoration: none;
+}
+
+.logo{
+    color: blue;
+    font-size: 22px;
+}
+
+.btn{
+border-color:rgb(7, 27, 107) ;
+border-radius: 5px;
+padding: 8px;
+text-decoration: none;
+background-color: blanchedalmond;
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+    background-color: blue;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button a{
+    color: white;
+    text-decoration: none;
+}
+
+.Words{
+   display: flex;
+   flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.roll-pics{
+    display:flex;
+    justify-content: center;
+    margin: 20px auto;
+    padding: 10px 20px;
+    gap: 8px;  
+   border-radius: 5px;
+   align-items: flex-end;
+}
+
+.roll-pics img {
+    width: 250px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+}
+
+.support{
+display: flex;
+width: 50px;
+height: 50px;
+justify-content: center;
+margin: 20px auto;
+padding: 10px 20px;
+gap: 100px;
+margin-top: 70px;
+flex-direction: row;
+}
+
+.classc1,
+.classc5 {
+    width: 250px;
+    height: 300px; /* taller */
+}
+
+.classc2,
+.classc4 {
+    width: 250px;
+    height: 250px; /* shorter */
+}
+
+
+.classc3
+ {
+    width: 250px;
+    height: 200px; /* shorter */
+}
